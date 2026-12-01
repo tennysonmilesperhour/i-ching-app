@@ -19,7 +19,7 @@ import { HEXAGRAM_INTERPRETATIONS } from './hexagramInterpretations.js';
 
 export const SITE_URL = 'https://thefreeiching.com';
 export const SITE_NAME = 'The Free I Ching';
-export const CONTENT_UPDATED = '2026-10-31';
+export const CONTENT_UPDATED = '2026-12-01';
 export const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
 export const REFLECTION_NOTICE = 'The I Ching is a tool for reflection, not a prediction. Nothing here forecasts events or replaces professional advice.';
 export const LINES_SOURCE_URL = 'https://github.com/jesshewitt/i-ching';
@@ -44,6 +44,30 @@ const pct = (x) => `${Number((x * 100).toFixed(2))}%`;
 export function hexagramPath(n) { return `/library/${n}`; }
 export function trigramPath(slug) { return `/trigrams/${slug}`; }
 export function hexagramUrl(n) { return `${SITE_URL}${hexagramPath(n)}`; }
+
+export const HOME_TITLE = `Free I Ching Reading Online | ${SITE_NAME}`;
+export const SEO_DESCRIPTION_MAX = 160;
+
+/** Pinyin without tone marks, one capital per syllable: "xiǎo chù" becomes "Xiao Chu". */
+function seoPinyin(n) {
+  return String(HEXAGRAM_PINYIN[n]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/\s+/).map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+}
+
+/** Search title for a hexagram page, e.g. "Hexagram 1: Qian, The Creative. Meaning and Changing Lines". */
+export function hexagramSeoTitle(n) {
+  return `Hexagram ${n}: ${seoPinyin(n)}, ${HEXAGRAM_NAMES[n]}. Meaning and Changing Lines`;
+}
+
+/** Meta description for a hexagram page: a fixed lead, then the judgment trimmed to fit SEO_DESCRIPTION_MAX. */
+export function hexagramSeoDescription(n, judgment, max = SEO_DESCRIPTION_MAX) {
+  const lead = `Hexagram ${n}, ${seoPinyin(n)} (${HEXAGRAM_NAMES[n]}): meaning and changing lines. `;
+  const body = String(judgment || '').replace(/\s+/g, ' ').trim();
+  if (lead.length + body.length <= max) return lead + body;
+  const room = max - lead.length - 1;
+  const cut = body.slice(0, room);
+  const space = cut.lastIndexOf(' ');
+  return `${lead}${(space > 20 ? cut.slice(0, space) : cut).replace(/[,;:\s]+$/, '')}\u2026`;
+}
 export function hexagramShareImageUrl(n) { return `${SITE_URL}/share/hexagram-${n}.png`; }
 
 export function trigramIndexOf(slug) {
@@ -635,7 +659,7 @@ function homePage() {
   const page = {
     path: '/',
     kind: 'home',
-    title: `${SITE_NAME}: A Quiet Oracle`,
+    title: HOME_TITLE,
     description,
     h1: SITE_NAME,
     eyebrow: '易經 · The Book of Changes',
@@ -803,6 +827,7 @@ function faqPage() {
 
 /** Visible changes to the site and its open data, newest first. Add an entry whenever CONTENT_UPDATED is bumped. */
 export const CHANGELOG = [
+  { date: '2026-12-01', items: ['Clearer search titles: the home page is now titled Free I Ching Reading Online, and each hexagram page leads with its pinyin name and says it covers meaning and changing lines.'] },
   { date: '2026-10-31', items: [
     'Added this changelog, a [FAQ page](/faq) with FAQPage markup, and an explainer on [nuclear, inverse and opposite hexagrams](/related-hexagrams).',
     'Added Hanyu Pinyin for all 64 hexagram names and 8 trigrams to the pages, the [open data](/data) (new pinyin column), llms.txt topic files and the MCP get_hexagram tool, which now also finds hexagrams by pinyin.',
