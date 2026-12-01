@@ -1,6 +1,6 @@
 import { HEXAGRAM_NAMES } from './hexagramData.js';
 import { HEXAGRAM_INTERPRETATIONS } from './hexagramInterpretations.js';
-import { allPages, hexagramShareImageUrl } from './siteContent.js';
+import { HOME_TITLE, allPages, hexagramSeoDescription, hexagramSeoTitle, hexagramShareImageUrl } from './siteContent.js';
 
 export const SITE_ORIGIN = 'https://thefreeiching.com';
 export const OG_IMAGE = `${SITE_ORIGIN}/og-image.png`;
@@ -57,7 +57,7 @@ export function seoForPath(pathname) {
   if (path === '/') {
     return page({
       path,
-      title: 'The Free I Ching: A Quiet Oracle',
+      title: HOME_TITLE,
       description: DEFAULT_DESCRIPTION,
       canonical: `${SITE_ORIGIN}/`,
     });
@@ -80,8 +80,8 @@ export function seoForPath(pathname) {
     if (name && interpretation) {
       return page({
         path,
-        title: `${number}. ${name} · The Free I Ching`,
-        description: truncate(interpretation.judgment),
+        title: hexagramSeoTitle(number),
+        description: hexagramSeoDescription(number, interpretation.judgment),
         canonical: `${SITE_ORIGIN}/library/${number}`,
         type: 'article',
         image: hexagramShareImageUrl(number),
