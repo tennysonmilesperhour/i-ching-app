@@ -53,7 +53,7 @@
     "tailwindcss-animate": "^1.0.0"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^8.6.3",
     "@eslint/js": "^9.0.0",
     "@vitejs/plugin-react": "^6.3.0",
