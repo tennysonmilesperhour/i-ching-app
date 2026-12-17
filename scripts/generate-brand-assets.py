@@ -117,7 +117,7 @@ def og_image():
     draw_centered(draw, "易經", zh, 168, INK)
     draw.line((460, 318, 740, 318), fill=RULE[:3], width=1)
     draw_centered(draw, "The Free I Ching", title, 348, INK)
-    draw_centered(draw, "A quiet oracle", sub, 440, MUTED, tracking=4)
+    draw_centered(draw, "A space for reflection", sub, 440, MUTED, tracking=4)
 
     image.save(PUBLIC / "og-image.png", "PNG", optimize=True)
 

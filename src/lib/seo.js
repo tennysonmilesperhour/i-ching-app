@@ -4,8 +4,8 @@ import { HOME_TITLE, allPages, hexagramSeoDescription, hexagramSeoTitle, hexagra
 
 export const SITE_ORIGIN = 'https://thefreeiching.com';
 export const OG_IMAGE = `${SITE_ORIGIN}/og-image.png`;
-export const DEFAULT_DESCRIPTION = 'A quiet, transparent I Ching oracle with guided and deep readings, changing-line text, and a private reflection journal.';
-const OG_IMAGE_ALT = 'The Free I Ching, a quiet oracle';
+export const DEFAULT_DESCRIPTION = 'A quiet, transparent I Ching for reflection, with guided and deep readings, changing-line text and a private journal.';
+const OG_IMAGE_ALT = 'The Free I Ching, a quiet space for reflection';
 
 const APP_TITLES = {
   '/journal': 'Journal',
