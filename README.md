@@ -1,6 +1,6 @@
 # The Free I Ching
 
-A quiet I Ching oracle with two intentional reading roles:
+A quiet I Ching for reflection with two intentional reading roles:
 
 - **Inquirer** puts meaning and reflection first.
 - **Adept** adds trigrams, line values, changing-line text, sources, and method detail.

@@ -120,7 +120,7 @@ const linksToText = (t) => t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, text, hre
 export function buildLlmsFiles() {
   const root = `# ${SITE_NAME}
 
-> Free, quiet I Ching oracle and reference at ${SITE_URL}. Cast a reading, browse all 64 hexagrams and 8 trigrams, read changing-line text. ${REFLECTION_NOTICE}
+> Free, quiet I Ching for reflection and reference at ${SITE_URL}. Cast a reading, browse all 64 hexagrams and 8 trigrams, read changing-line text. ${REFLECTION_NOTICE}
 
 ## How to cite
 - Cite the page you used, with its URL and the "updated" date shown on the page.

@@ -19,7 +19,7 @@ import { HEXAGRAM_INTERPRETATIONS } from './hexagramInterpretations.js';
 
 export const SITE_URL = 'https://thefreeiching.com';
 export const SITE_NAME = 'The Free I Ching';
-export const CONTENT_UPDATED = '2026-12-01';
+export const CONTENT_UPDATED = '2026-12-17';
 export const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
 export const REFLECTION_NOTICE = 'The I Ching is a tool for reflection, not a prediction. Nothing here forecasts events or replaces professional advice.';
 export const LINES_SOURCE_URL = 'https://github.com/jesshewitt/i-ching';
@@ -655,7 +655,7 @@ export function dataCatalogLd() {
 }
 
 function homePage() {
-  const description = 'A free, quiet I Ching oracle with guided Inquirer and deeper Adept readings, a library of all 64 hexagrams, changing-line text and a private journal that stays on your device.';
+  const description = 'A free, quiet I Ching for reflection, with guided and deeper readings, all 64 hexagrams, changing-line text and a private journal on your device.';
   const page = {
     path: '/',
     kind: 'home',
@@ -827,6 +827,7 @@ function faqPage() {
 
 /** Visible changes to the site and its open data, newest first. Add an entry whenever CONTENT_UPDATED is bumped. */
 export const CHANGELOG = [
+  { date: '2026-12-17', items: ['The home page, share descriptions and share image now describe the site as a space for reflection rather than an oracle.'] },
   { date: '2026-12-01', items: ['Clearer search titles: the home page is now titled Free I Ching Reading Online, and each hexagram page leads with its pinyin name and says it covers meaning and changing lines.'] },
   { date: '2026-10-31', items: [
     'Added this changelog, a [FAQ page](/faq) with FAQPage markup, and an explainer on [nuclear, inverse and opposite hexagrams](/related-hexagrams).',

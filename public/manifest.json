@@ -1,7 +1,7 @@
 {
   "name": "The Free I Ching",
   "short_name": "I Ching",
-  "description": "A quiet, transparent I Ching oracle and reflection journal.",
+  "description": "A quiet, transparent I Ching for reflection, with a private journal.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
