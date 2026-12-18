@@ -17,8 +17,8 @@
     "capacitor:copy:before": "node scripts/check-native-bundle.mjs"
   },
   "dependencies": {
-    "@capacitor/core": "^8.6.3",
-    "@capacitor/ios": "^8.6.3",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/ios": "^9.1.1",
     "@radix-ui/react-accordion": "^1.3.1",
     "@radix-ui/react-aspect-ratio": "^1.2.0",
     "@radix-ui/react-avatar": "^1.3.1",
@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^8.6.3",
+    "@capacitor/cli": "^9.1.1",
     "@eslint/js": "^9.0.0",
     "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.7.1",

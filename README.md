@@ -53,7 +53,9 @@ rules and release checklist.
 ## iOS
 
 The Capacitor project uses bundle ID `com.thefreeiching.app` and bundles the
-complete Vite build for offline use. Install dependencies, then run:
+complete Vite build for offline use. It is on Capacitor 9, which needs Node 24
+or newer, Xcode 27 or newer, and iOS 16 or later on the device. Install
+dependencies, then run:
 
 ```sh
 npm run native:sync
