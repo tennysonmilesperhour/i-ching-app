@@ -44,7 +44,7 @@ export default function Layout() {
           <span />
         </div>
       )}
-      <header className="safe-area-header fixed top-0 inset-x-0 z-40 border-b border-stone/30 bg-parchment/95 backdrop-blur-sm">
+      <header className="safe-area-header fixed top-0 inset-x-0 z-40 border-b border-stone/30 bg-parchment/95 backdrop-blur-xs">
         <div className="max-w-2xl mx-auto px-6 h-14 flex items-center justify-between">
           <Link to="/" aria-label="The Free I Ching home" className="font-serif text-xl tracking-widest text-ink/80 hover:text-ink transition-colors">
             易經

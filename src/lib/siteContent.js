@@ -285,7 +285,7 @@ function blockHtml(b) {
     case 'note': return `<p class="mt-6 text-xs leading-relaxed text-ink/60">${inline(b.text)}</p>`;
     case 'ul': return `<ul class="mt-3 list-disc space-y-1 pl-5 text-base leading-7 text-ink/80">${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>`;
     case 'ol': return `<ol class="mt-3 list-decimal space-y-1 pl-5 text-base leading-7 text-ink/80">${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</ol>`;
-    case 'facts': return `<dl class="mt-3 grid grid-cols-[auto,1fr] gap-x-4 gap-y-1 text-sm text-ink/80">${b.items.map(([k, v]) => `<dt class="text-ink/55">${esc(k)}</dt><dd>${inline(v)}</dd>`).join('')}</dl>`;
+    case 'facts': return `<dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm text-ink/80">${b.items.map(([k, v]) => `<dt class="text-ink/55">${esc(k)}</dt><dd>${inline(v)}</dd>`).join('')}</dl>`;
     case 'quote': return `<blockquote class="mt-3 border-l border-stone/40 pl-4 font-serif text-base italic leading-[1.75] text-ink/75">${esc(b.text).replace(/\n/g, '<br>')}</blockquote>`;
     case 'figure': return figureHtml(b.lines, b.label);
     case 'table': return `<div class="mt-3 overflow-x-auto"><table class="w-full text-left text-sm text-ink/80"><thead><tr>${b.head.map((h) => `<th class="border-b border-stone/30 py-2 pr-4 font-medium text-ink/60">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td class="border-b border-stone/15 py-2 pr-4">${inline(String(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;

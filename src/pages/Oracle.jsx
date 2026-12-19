@@ -222,7 +222,7 @@ export default function Oracle() {
               value={question}
               onChange={(e) => setQuestion(e.target.value)}
               placeholder="What do I need to understand about..."
-              className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink placeholder:text-ink/45 focus:outline-none focus:border-ink/50 resize-none"
+              className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink placeholder:text-ink/45 focus:outline-hidden focus:border-ink/50 resize-none"
               rows={3}
             />
           </div>
@@ -234,9 +234,9 @@ export default function Oracle() {
             <div className="space-y-3">
               <button
                 onClick={() => { setMethod('yarrow'); cast(); }}
-                className="w-full flex items-center gap-4 p-4 rounded border border-stone/30 hover:border-ink/40 hover:bg-ink/[0.02] transition-colors text-left"
+                className="w-full flex items-center gap-4 p-4 rounded border border-stone/30 hover:border-ink/40 hover:bg-ink/2 transition-colors text-left"
               >
-                <span className="flex-shrink-0 w-10 h-10 rounded-full border border-stone/30 flex items-center justify-center">
+                <span className="shrink-0 w-10 h-10 rounded-full border border-stone/30 flex items-center justify-center">
                   <Sparkles className="w-4 h-4 text-ink/60" strokeWidth={1.5} />
                 </span>
                 <span className="flex-1">
@@ -248,9 +248,9 @@ export default function Oracle() {
 
               <button
                 onClick={() => { setMethod('coin'); setCoinStep(0); setCoinLines([]); }}
-                className="w-full flex items-center gap-4 p-4 rounded border border-stone/30 hover:border-ink/40 hover:bg-ink/[0.02] transition-colors text-left"
+                className="w-full flex items-center gap-4 p-4 rounded border border-stone/30 hover:border-ink/40 hover:bg-ink/2 transition-colors text-left"
               >
-                <span className="flex-shrink-0 w-10 h-10 rounded-full border border-stone/30 flex items-center justify-center">
+                <span className="shrink-0 w-10 h-10 rounded-full border border-stone/30 flex items-center justify-center">
                   <Coins className="w-4 h-4 text-ink/60" strokeWidth={1.5} />
                 </span>
                 <span className="flex-1">

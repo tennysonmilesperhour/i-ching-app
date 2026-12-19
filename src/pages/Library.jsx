@@ -37,7 +37,7 @@ export default function Library() {
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="Search by number, name, or character"
-          className="w-full rounded-full border border-stone/35 bg-transparent py-3 pl-11 pr-4 text-sm text-ink placeholder:text-ink/45 focus:border-ink/55 focus:outline-none"
+          className="w-full rounded-full border border-stone/35 bg-transparent py-3 pl-11 pr-4 text-sm text-ink placeholder:text-ink/45 focus:border-ink/55 focus:outline-hidden"
         />
       </label>
 
@@ -50,7 +50,7 @@ export default function Library() {
               <Link
                 key={number}
                 to={`/library/${number}`}
-                className="group flex min-h-44 items-center gap-5 rounded-lg border border-stone/25 p-5 transition-colors hover:border-ink/40 hover:bg-ink/[0.02]"
+                className="group flex min-h-44 items-center gap-5 rounded-lg border border-stone/25 p-5 transition-colors hover:border-ink/40 hover:bg-ink/2"
               >
                 <HexagramVisual lines={lines} size="sm" label={`Hexagram ${number}, ${HEXAGRAM_NAMES[number]}`} />
                 <div className="min-w-0 flex-1">

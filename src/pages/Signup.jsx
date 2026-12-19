@@ -61,7 +61,7 @@ export default function Signup() {
             autoComplete="name"
             value={displayName}
             onChange={(e) => setDisplayName(e.target.value)}
-            className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink placeholder:text-ink/45 focus:outline-none focus:border-ink/50"
+            className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink placeholder:text-ink/45 focus:outline-hidden focus:border-ink/50"
           />
         </div>
         <div>
@@ -72,7 +72,7 @@ export default function Signup() {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink focus:outline-none focus:border-ink/40"
+            className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink focus:outline-hidden focus:border-ink/40"
           />
         </div>
         <div>
@@ -84,7 +84,7 @@ export default function Signup() {
             minLength={6}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink focus:outline-none focus:border-ink/40"
+            className="w-full bg-transparent border border-stone/30 rounded px-4 py-3 text-ink focus:outline-hidden focus:border-ink/40"
           />
           <p className="mt-1 text-xs text-ink/55">At least 6 characters.</p>
         </div>
