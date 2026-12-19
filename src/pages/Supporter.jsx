@@ -116,7 +116,7 @@ export default function Supporter() {
         </div>
       ) : supporter.entitled ? (
         <div className="space-y-6">
-          <div className="flex items-center gap-3 rounded-lg border border-amber-700/25 bg-amber-500/[0.08] px-5 py-4">
+          <div className="flex items-center gap-3 rounded-lg border border-amber-700/25 bg-amber-500/8 px-5 py-4">
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-amber-700 text-white">
               <Check className="h-4 w-4" aria-hidden="true" />
             </span>

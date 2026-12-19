@@ -28,7 +28,7 @@ export default function SupportThanks() {
       </p>
       <Link
         to="/"
-        className="mt-8 inline-flex min-h-11 items-center rounded bg-ink px-5 py-2 text-sm tracking-wide text-parchment transition-colors hover:bg-ink/85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink/60 focus-visible:ring-offset-2 focus-visible:ring-offset-parchment"
+        className="mt-8 inline-flex min-h-11 items-center rounded bg-ink px-5 py-2 text-sm tracking-wide text-parchment transition-colors hover:bg-ink/85 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink/60 focus-visible:ring-offset-2 focus-visible:ring-offset-parchment"
       >
         Return to the oracle
       </Link>

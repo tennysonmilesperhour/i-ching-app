@@ -71,7 +71,7 @@ export default function Profile() {
               type="text"
               value={displayName}
               onChange={(e) => setDisplayName(e.target.value)}
-              className="w-full bg-transparent border border-stone/30 rounded px-4 py-2 text-ink focus:outline-none focus:border-ink/40"
+              className="w-full bg-transparent border border-stone/30 rounded px-4 py-2 text-ink focus:outline-hidden focus:border-ink/40"
             />
             <div className="flex gap-3">
               <button

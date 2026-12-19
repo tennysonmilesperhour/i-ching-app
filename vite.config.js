@@ -1,5 +1,6 @@
 import path from 'path'
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
 // The iOS app is built with VITE_NATIVE_BUILD=1 (npm run native:sync). It is
@@ -28,5 +29,6 @@ export default defineConfig({
     : {},
   plugins: [
     react(),
+    tailwindcss(),
   ]
 });

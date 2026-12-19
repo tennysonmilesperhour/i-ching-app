@@ -29,7 +29,7 @@ export default function ReadingModeSelector({ value, onChange, compact = false }
               type="button"
               onClick={() => onChange(mode.value)}
               aria-pressed={value === mode.value}
-              className={`rounded-full px-4 py-1.5 text-xs tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ink/40
+              className={`rounded-full px-4 py-1.5 text-xs tracking-wide transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ink/40
                 ${value === mode.value
                   ? 'bg-ink text-parchment'
                   : 'text-ink/55 hover:text-ink/80'
@@ -62,10 +62,10 @@ export default function ReadingModeSelector({ value, onChange, compact = false }
               type="button"
               onClick={() => onChange(mode.value)}
               aria-pressed={selected}
-              className={`relative min-h-36 rounded-lg border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ink/40
+              className={`relative min-h-36 rounded-lg border p-5 text-left transition-all focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ink/40
                 ${selected
                   ? 'border-ink/55 bg-ink/[0.035] shadow-[inset_0_0_0_1px_rgba(31,28,26,0.04)]'
-                  : 'border-stone/30 hover:border-ink/35 hover:bg-ink/[0.015]'
+                  : 'border-stone/30 hover:border-ink/35 hover:bg-ink/1.5'
                 }`}
             >
               <span className="mb-5 flex items-start justify-between gap-4">

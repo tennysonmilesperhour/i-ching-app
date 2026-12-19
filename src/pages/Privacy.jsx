@@ -90,14 +90,14 @@ export default function Privacy() {
                 <button
                   type="button"
                   onClick={handleErase}
-                  className="min-h-11 rounded bg-ink px-4 py-2 text-sm text-parchment transition-colors hover:bg-ink/85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink/55"
+                  className="min-h-11 rounded bg-ink px-4 py-2 text-sm text-parchment transition-colors hover:bg-ink/85 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink/55"
                 >
                   Erase all data
                 </button>
                 <button
                   type="button"
                   onClick={() => setConfirmingErase(false)}
-                  className="min-h-11 rounded px-4 py-2 text-sm text-ink/65 underline underline-offset-4 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink/55"
+                  className="min-h-11 rounded px-4 py-2 text-sm text-ink/65 underline underline-offset-4 hover:text-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink/55"
                 >
                   Cancel
                 </button>
@@ -107,7 +107,7 @@ export default function Privacy() {
             <button
               type="button"
               onClick={() => setConfirmingErase(true)}
-              className="mt-4 min-h-11 rounded border border-stone/35 px-4 py-2 text-sm text-ink/65 transition-colors hover:border-ink/40 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink/55"
+              className="mt-4 min-h-11 rounded border border-stone/35 px-4 py-2 text-sm text-ink/65 transition-colors hover:border-ink/40 hover:text-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink/55"
             >
               Erase my local data
             </button>

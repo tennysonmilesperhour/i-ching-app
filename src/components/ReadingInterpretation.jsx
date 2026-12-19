@@ -56,7 +56,7 @@ function TrigramStructure({ trigrams }) {
       ].map(([position, trigram]) => (
         <div key={position} className="space-y-2 text-center">
           <span className="text-xs tracking-widest uppercase text-ink/55">{position}</span>
-          <div className="text-4xl leading-none text-ink/80" aria-hidden="true">{trigram.symbol}</div>
+          <div className="mt-2 text-4xl leading-none text-ink/80" aria-hidden="true">{trigram.symbol}</div>
           <p className="font-serif text-ink/80">{trigram.element} · {trigram.chinese}</p>
           <p className="text-xs italic leading-relaxed text-ink/60">{trigram.attribute}</p>
         </div>
@@ -116,7 +116,7 @@ function InquirerReading({ interpretation }) {
         </section>
       )}
       {interpretation?.image && (
-        <section className="space-y-3 rounded-lg border border-stone/30 bg-ink/[0.025] px-6 py-6">
+        <section className="space-y-3 rounded-lg border border-stone/30 bg-ink/2.5 px-6 py-6">
           <h2 className="text-xs tracking-widest uppercase text-ink/55">An image to carry</h2>
           <p className="font-serif text-lg italic leading-[1.8] text-ink/75">{interpretation.image}</p>
         </section>
@@ -260,10 +260,10 @@ function SourcesAndMethod({ method }) {
 
   return (
     <details className="group border-t border-stone/25 pt-8">
-      <summary className="cursor-pointer list-none text-xs tracking-widest uppercase text-ink/60 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ink/40">
+      <summary className="cursor-pointer list-none text-xs tracking-widest uppercase text-ink/60 focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ink/40">
         Sources &amp; method <span aria-hidden="true" className="ml-2 inline-block transition-transform group-open:rotate-45">+</span>
       </summary>
-      <div className="mt-5 space-y-5 rounded-lg border border-stone/25 bg-ink/[0.02] p-5 text-sm leading-relaxed text-ink/65">
+      <div className="mt-5 space-y-5 rounded-lg border border-stone/25 bg-ink/2 p-5 text-sm leading-relaxed text-ink/65">
         <div>
           <h3 className="font-medium text-ink/85">{methodName}</h3>
           <p className="mt-1">{methodDetail}</p>

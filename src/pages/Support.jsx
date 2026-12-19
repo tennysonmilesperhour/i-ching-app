@@ -13,7 +13,7 @@ export default function Support() {
 
       <a
         href={SUPPORT_MAILTO}
-        className="mt-8 flex min-h-14 items-center gap-4 rounded-lg border border-stone/30 px-5 py-4 text-ink/75 transition-colors hover:border-ink/40 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink/50"
+        className="mt-8 flex min-h-14 items-center gap-4 rounded-lg border border-stone/30 px-5 py-4 text-ink/75 transition-colors hover:border-ink/40 hover:text-ink focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ink/50"
       >
         <Mail className="h-5 w-5 shrink-0 text-sage" strokeWidth={1.5} aria-hidden="true" />
         <span>

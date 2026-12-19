@@ -62,7 +62,7 @@ export default function ReadingPractice({ reading }) {
     setDirty(true);
   };
 
-  const textFieldClass = 'w-full rounded border border-stone/35 bg-transparent px-4 py-3 text-ink placeholder:text-ink/45 focus:border-ink/55 focus:outline-none';
+  const textFieldClass = 'w-full rounded border border-stone/35 bg-transparent px-4 py-3 text-ink placeholder:text-ink/45 focus:border-ink/55 focus:outline-hidden';
 
   return (
     <section className="space-y-8 border-t border-stone/25 pt-8" aria-labelledby="practice-heading">
@@ -110,7 +110,7 @@ export default function ReadingPractice({ reading }) {
                 type="button"
                 aria-pressed={selected}
                 onClick={() => update('sphere_focus', value)}
-                className={`rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ink/40 ${selected ? 'border-ink/55 bg-ink text-parchment' : 'border-stone/35 text-ink/65 hover:border-ink/45 hover:text-ink'}`}
+                className={`rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ink/40 ${selected ? 'border-ink/55 bg-ink text-parchment' : 'border-stone/35 text-ink/65 hover:border-ink/45 hover:text-ink'}`}
               >
                 {label}
               </button>
@@ -121,7 +121,7 @@ export default function ReadingPractice({ reading }) {
 
       <label className="block space-y-2">
         <span className="text-xs tracking-widest uppercase text-ink/55">First response</span>
-        <span className="block text-sm italic leading-relaxed text-ink/60">What does this stir, and where does it already appear in your life?</span>
+        <span className="mt-2 block text-sm italic leading-relaxed text-ink/60">What does this stir, and where does it already appear in your life?</span>
         <textarea
           value={fields.notes}
           onChange={(event) => update('notes', event.target.value)}
@@ -133,7 +133,7 @@ export default function ReadingPractice({ reading }) {
 
       <label className="block space-y-2">
         <span className="text-xs tracking-widest uppercase text-ink/55">One practice</span>
-        <span className="block text-sm italic leading-relaxed text-ink/60">Name one small, observable way you will live the counsel.</span>
+        <span className="mt-2 block text-sm italic leading-relaxed text-ink/60">Name one small, observable way you will live the counsel.</span>
         <textarea
           value={fields.practice_intention}
           onChange={(event) => update('practice_intention', event.target.value)}
@@ -145,7 +145,7 @@ export default function ReadingPractice({ reading }) {
 
       <label className="block space-y-2">
         <span className="text-xs tracking-widest uppercase text-ink/55">What changed?</span>
-        <span className="block text-sm italic leading-relaxed text-ink/60">When you return, record what became visible—not whether the oracle was “right.”</span>
+        <span className="mt-2 block text-sm italic leading-relaxed text-ink/60">When you return, record what became visible—not whether the oracle was “right.”</span>
         <textarea
           value={fields.outcome_notes}
           onChange={(event) => update('outcome_notes', event.target.value)}

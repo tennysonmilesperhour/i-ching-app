@@ -56,7 +56,7 @@ export default function Journal() {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search questions and reflections"
-              className="w-full rounded border border-stone/35 bg-transparent py-2.5 pl-11 pr-4 text-sm placeholder:text-ink/45 focus:border-ink/55 focus:outline-none"
+              className="w-full rounded border border-stone/35 bg-transparent py-2.5 pl-11 pr-4 text-sm placeholder:text-ink/45 focus:border-ink/55 focus:outline-hidden"
             />
           </label>
           <label>
@@ -64,7 +64,7 @@ export default function Journal() {
             <select
               value={filter}
               onChange={(event) => setFilter(event.target.value)}
-              className="h-full w-full rounded border border-stone/35 bg-parchment px-4 py-2.5 text-sm text-ink/70 focus:border-ink/55 focus:outline-none sm:w-auto"
+              className="h-full w-full rounded border border-stone/35 bg-parchment px-4 py-2.5 text-sm text-ink/70 focus:border-ink/55 focus:outline-hidden sm:w-auto"
             >
               <option value="all">All readings</option>
               <option value="due">Due to revisit</option>
